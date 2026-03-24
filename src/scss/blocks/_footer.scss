@@ -1,0 +1,36 @@
+.footer {
+	background-color: rgb(62, 62, 62);
+	padding: 50px 0;
+	font-size: 32px;
+    color: #fff;
+
+	h1 {
+		font-size: 32px;
+	}
+
+	@media (max-width: 1200px) {
+		font-size: 26px;
+	}
+}
+.footer{
+	  padding-top: 21px;
+    padding-bottom: 0px;
+   background-color: blue;
+}
+.footer-a{
+	  display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+    padding-top: 20px;
+}
+.footer-a>h2{
+	 font-family: var(--font-family);
+            font-weight: 700;
+            font-size: 40px;
+            line-height: 140%;
+            color: white;
+            padding-bottom: 29px;
+			max-width: 1100px;
+			padding-left: 400px;
+}

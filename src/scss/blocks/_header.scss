@@ -1,0 +1,41 @@
+header{
+    padding-top: 21px;
+    padding-bottom: 0px;
+    background-color: blue;
+}
+    
+
+
+.header-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+    padding-top: 20px;
+    
+
+}
+.geo{
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 19px;
+line-height: 140%;
+color: var(--white);
+max-width: 200px;
+}
+.glaz{
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 40px;
+line-height: 140%;
+color: var(--white);
+}
+.header-record>p{
+ font-family: var(--font-family);
+font-weight: 400;
+font-size: 19px;
+line-height: 140%;
+color: var(--white);
+max-width: 200px;
+}
+

@@ -1,0 +1,142 @@
+/* Base */
+@import "./base/reset";
+@import "./base/vars";
+@import "./base/base";
+@import "./base/utils";
+@import "./base/containers";
+@import "./base/sticky-footer";
+@import "./base/fonts";
+
+/* Blocks */
+@import "./blocks/*.scss";
+
+
+    
+    .wumen{
+        position: relative;
+        padding-top: 0px;
+        padding-bottom: 50px;
+        padding-left: 150px;
+
+
+        h1{
+            font-family: var(--font-family);
+            font-weight: 700;
+            font-size: 40px;
+            line-height: 140%;
+            color: var(--black);
+            padding-bottom: 29px;
+           
+        }
+        p{
+           font-family: var(--font-family);
+font-weight: 500;
+font-size: 20px;
+line-height: 140%;
+color: var(--black);
+           max-width: 1150px;
+        }
+      
+    }
+
+
+.banner{
+    background-color: cornflowerblue;
+
+   
+}
+.swiper-wrapperХ{
+    display: flex;
+}
+
+.swiper-slide>img{
+    padding-top: 25px;
+    padding-left: 150px;
+}
+.swiper-slide>p{
+     font-family: var(--font-family);
+font-weight: 400;
+font-size: 22px;
+line-height: 140%;
+color: var(--white);
+margin-top: 15px;
+padding-left: 150px;
+padding-bottom: 30px;
+max-width: 1000px;
+}
+.Bragin{
+    margin-top: 25px;
+    padding-left: 150px;
+    margin-bottom: 30px;
+}
+.Bragin-a>h2{
+     font-family: var(--font-family);
+            font-weight: 700;
+            font-size: 40px;
+            line-height: 140%;
+            color: var(--black);
+            padding-bottom: 29px;
+}
+.Bragin-a>p{
+      font-family: var(--font-family);
+font-weight: 500;
+font-size: 20px;
+line-height: 140%;
+color: var(--black);
+           max-width: 1150px;
+           margin-bottom: 15px;
+     
+}
+.banner2{
+    background-color: cornflowerblue;
+
+   
+}
+.pole{
+       font-family: var(--font-family);
+font-weight: 500;
+font-size: 20px;
+line-height: 140%;
+color: var(--black);
+padding-top: 90px;
+           max-width: 1150px;
+           margin-bottom: 15px;   
+}
+.mirotvores{
+      margin-top: 25px;
+    padding-left: 150px;
+    margin-bottom: 30px
+}
+.mirotvorec-a>h2{
+     font-family: var(--font-family);
+            font-weight: 700;
+            font-size: 40px;
+            line-height: 140%;
+            color: var(--black);
+            padding-bottom: 29px;
+}
+.my-img{
+    width: 900px;
+    height: 600px;
+    padding-left: 150px;
+    padding-bottom: 25px;
+}
+.mirotvorec-a>p{
+  font-family: var(--font-family);
+font-weight: 500;
+font-size: 20px;
+line-height: 140%;
+color: var(--black);
+           max-width: 1150px;
+           margin-bottom: 15px;
+}
+.banner3{
+    background-color: cornflowerblue; 
+}
+.medali{
+    width: 600px;
+    height: 450px;
+    margin-left: 150px;
+}
+
+
